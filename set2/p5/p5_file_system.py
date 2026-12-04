@@ -1,10 +1,9 @@
-
 # Name: Diana C. Esguerra
 # Section: IV - BSIT - B
 # Activity: P5 - Student Information File System
 # Date: December 4, 2026
 
-FILE_NAME = "set2/p5/students.txt"
+FILE_NAME = "students.txt"
 
 
 # Load existing student records
